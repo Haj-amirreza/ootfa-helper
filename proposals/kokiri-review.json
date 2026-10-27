@@ -1,0 +1,15 @@
+{
+ "format": "ootfa-proposals-v1",
+ "base": "Haj-amirreza/ZELDA@11200b05 translations/fa",
+ "proposals": [
+  {
+   "kind": "manual",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x102A",
+   "segment": 8,
+   "old": "خدا... نگهدار...",
+   "new": "خدا... نگهدارت...",
+   "reason": "خداحافظی طبیعی‌تر؛ «نگهدار» به‌تنهایی ناقص به نظر می‌رسد"
+  }
+ ]
+}
