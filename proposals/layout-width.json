@@ -1,0 +1,60 @@
+{
+ "format": "ootfa-proposals-v1",
+ "base": "Haj-amirreza/ZELDA@11200b05 translations/fa (پس از consistency + kokiri-review)",
+ "proposals": [
+  {
+   "kind": "layout",
+   "file": "rest-01.json",
+   "id": "0x016B",
+   "segment": 7,
+   "old": "های‌رول به تو کمک می‌کنم، ",
+   "new": "های‌رول کمکت می‌کنم، ",
+   "reason": "خط ۲۵۹px بود (با ۱۲۰px رزرو نام)؛ «به تو کمک می‌کنم» → «کمکت می‌کنم» ← ۲۳۸px"
+  },
+  {
+   "kind": "layout",
+   "file": "rest-04.json",
+   "id": "0x400F",
+   "segment": 3,
+   "old": "با اینکه بعضی از ما تا ",
+   "new": "حتی تا ",
+   "reason": "خط ۲۸۶px بود؛ کوتاه‌تر با همان معنا ← ۲۱۶px"
+  },
+  {
+   "kind": "layout",
+   "file": "rest-04.json",
+   "id": "0x400F",
+   "segment": 5,
+   "old": " هم دنبالش گشته‌اند...",
+   "new": " هم دنبالش گشته‌ایم...",
+   "reason": "خط ۲۸۶px بود؛ کوتاه‌تر با همان معنا ← ۲۱۶px"
+  },
+  {
+   "kind": "layout",
+   "file": "rest-04.json",
+   "id": "0x4019",
+   "segment": 1,
+   "old": "از وقتی قلمروی زورا یخ زده، چنین ",
+   "new": "از یخ‌زدن قلمروی زورا، چنین ",
+   "reason": "خط ۲۷۳px بود؛ ← ۲۲۸px"
+  },
+  {
+   "kind": "layout",
+   "file": "rest-04.json",
+   "id": "0x4019",
+   "segment": 3,
+   "old": " خوبی",
+   "new": "‌ای",
+   "reason": "خط ۲۷۳px بود؛ ← ۲۲۸px"
+  },
+  {
+   "kind": "layout",
+   "file": "rest-04.json",
+   "id": "0x4036",
+   "segment": 0,
+   "old": "دوباره همدیگر را دیدیم، ",
+   "new": "دوباره دیدمت، ",
+   "reason": "خط ۲۵۰px بود (با رزرو نام)؛ ← ۲۰۵px"
+  }
+ ]
+}
