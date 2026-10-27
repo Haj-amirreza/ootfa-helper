@@ -1,0 +1,924 @@
+{
+ "format": "ootfa-proposals-v1",
+ "base": "Haj-amirreza/ZELDA@11200b05 translations/fa",
+ "proposals": [
+  {
+   "kind": "spacing",
+   "file": "items-0001-0064.json",
+   "id": "0x000B",
+   "segment": 5,
+   "old": "است و هیچ وقت نمی‌شکند!",
+   "new": "است و هیچ‌وقت نمی‌شکند!",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "items-0001-0064.json",
+   "id": "0x000C",
+   "segment": 5,
+   "old": "است و هیچ وقت نمی‌شکند!",
+   "new": "است و هیچ‌وقت نمی‌شکند!",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "items-0001-0064.json",
+   "id": "0x0039",
+   "segment": 6,
+   "old": "آن نگاه کن! همه جا چیزهای",
+   "new": "آن نگاه کن! همه‌جا چیزهای",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "items-0001-0064.json",
+   "id": "0x0058",
+   "segment": 9,
+   "old": " بگذار و همه چیز را منفجر کن!",
+   "new": " بگذار و همه‌چیز را منفجر کن!",
+   "reason": "شیوهٔ معیار"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x1003",
+   "segment": 0,
+   "old": "من همین جا منتظرت می‌مانم.",
+   "new": "من همین‌جا منتظرت می‌مانم.",
+   "reason": "شیوهٔ معیار"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x100C",
+   "segment": 0,
+   "old": "آفرین! این طوری از یک",
+   "new": "آفرین! این‌طوری از یک",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x101A",
+   "segment": 13,
+   "old": "اگر جرات داری،",
+   "new": "اگر جرئت داری،",
+   "reason": "املای درست"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x1025",
+   "segment": 0,
+   "old": "عجب تیرکمان دستی خوبی داری!",
+   "new": "عجب فلاخن خوبی داری!",
+   "reason": "Slingshot در واژه‌نامه «فلاخن» است"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x1025",
+   "segment": 5,
+   "old": "اگر تیرکمان دستی‌ات آماده باشد،",
+   "new": "اگر فلاخنت آماده باشد،",
+   "reason": "Slingshot در واژه‌نامه «فلاخن» است"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x1029",
+   "segment": 16,
+   "old": "آری، به زودی از دنیا می‌روم...",
+   "new": "آری، به‌زودی از دنیا می‌روم...",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x102F",
+   "segment": 4,
+   "old": "چه کار داری؟",
+   "new": "چه‌کار داری؟",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x1030",
+   "segment": 1,
+   "old": "دست کم باید ",
+   "new": "دست‌کم باید ",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x1033",
+   "segment": 2,
+   "old": "دست کم به ",
+   "new": "دست‌کم به ",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x1039",
+   "segment": 17,
+   "old": "START",
+   "new": "شروع",
+   "reason": "بقیهٔ پیام‌ها «دکمه شروع» دارند. اگر START در موتور توکن نام دکمه است، این مورد را اعمال نکنید"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x103A",
+   "segment": 25,
+   "old": "START",
+   "new": "شروع",
+   "reason": "بقیهٔ پیام‌ها «دکمه شروع» دارند. اگر START در موتور توکن نام دکمه است، این مورد را اعمال نکنید"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x103A",
+   "segment": 45,
+   "old": "همه چیز را فهمیدی؟",
+   "new": "همه‌چیز را فهمیدی؟",
+   "reason": "شیوهٔ معیار"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x103B",
+   "segment": 4,
+   "old": "START",
+   "new": "شروع",
+   "reason": "بقیهٔ پیام‌ها «دکمه شروع» دارند. اگر START در موتور توکن نام دکمه است، این مورد را اعمال نکنید"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x103D",
+   "segment": 7,
+   "old": "START",
+   "new": "شروع",
+   "reason": "بقیهٔ پیام‌ها «دکمه شروع» دارند. اگر START در موتور توکن نام دکمه است، این مورد را اعمال نکنید"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x1041",
+   "segment": 0,
+   "old": "این که درست آهنگ ساریا نیست...",
+   "new": "این که درست آواز ساریا نیست...",
+   "reason": "هماهنگ با نام بقیهٔ آوازها: آواز اپونا، آواز زمان، آواز خورشید، آواز طوفان"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x1045",
+   "segment": 2,
+   "old": "چه کار کردی؟!",
+   "new": "چه‌کار کردی؟!",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x1046",
+   "segment": 1,
+   "old": "در خانه من چه کار می‌کنی؟!",
+   "new": "در خانه من چه‌کار می‌کنی؟!",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x1050",
+   "segment": 3,
+   "old": "مرغزار مقدس جنگل، در انتهای",
+   "new": "چمنزار مقدس جنگل، در انتهای",
+   "reason": "یکدستی نام Sacred Forest Meadow"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x1069",
+   "segment": 2,
+   "old": "واقعیت، به زودی تنها چیزی که",
+   "new": "واقعیت، به‌زودی تنها چیزی که",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1000-106f.json",
+   "id": "0x106C",
+   "segment": 8,
+   "old": "مینوئه جنگل",
+   "new": "منوئه جنگل",
+   "reason": "یکدستی نام Minuet of Forest (۳ مورد دیگر «منوئه»)"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1070-10df.json",
+   "id": "0x1070",
+   "segment": 1,
+   "old": "ساریا دیگر هیچ وقت برنمی‌گردد...",
+   "new": "ساریا دیگر هیچ‌وقت برنمی‌گردد...",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1070-10df.json",
+   "id": "0x107E",
+   "segment": 7,
+   "old": "ترای‌فورس",
+   "new": "تری‌فورس",
+   "reason": "یکدستی نام Triforce (۳۱ مورد دیگر «تری‌فورس»)"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1070-10df.json",
+   "id": "0x10A8",
+   "segment": 9,
+   "old": "این جا روزی برای هردوی ما",
+   "new": "اینجا روزی برای هر دوی ما",
+   "reason": "یکدستی (۱۳۶ مورد «اینجا»)؛ شیوهٔ معیار"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1070-10df.json",
+   "id": "0x10AD",
+   "segment": 2,
+   "old": "آهنگ ساریا",
+   "new": "آواز ساریا",
+   "reason": "هماهنگ با نام بقیهٔ آوازها: آواز اپونا، آواز زمان، آواز خورشید، آواز طوفان"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1070-10df.json",
+   "id": "0x10B7",
+   "segment": 1,
+   "old": "هرکس وارد این جنگل شود،",
+   "new": "هر کس وارد این جنگل شود،",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1070-10df.json",
+   "id": "0x10BB",
+   "segment": 1,
+   "old": "آهنگ ساریا",
+   "new": "آواز ساریا",
+   "reason": "هماهنگ با نام بقیهٔ آوازها: آواز اپونا، آواز زمان، آواز خورشید، آواز طوفان"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1070-10df.json",
+   "id": "0x10BC",
+   "segment": 2,
+   "old": "آخر هیچ چیز عجیبی ندارد...",
+   "new": "آخر هیچ‌چیز عجیبی ندارد...",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "term",
+   "file": "kokiri-1070-10df.json",
+   "id": "0x10D6",
+   "segment": 1,
+   "old": "بابت بدرفتاری‌ام با او متاسفم.",
+   "new": "بابت بدرفتاری‌ام با او متأسفم.",
+   "reason": "املای درست؛ «أ» در ۱۰ جای دیگر متن هست، پس در فونت وجود دارد"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1070-10df.json",
+   "id": "0x10D9",
+   "segment": 1,
+   "old": "چه کار کردی؟",
+   "new": "چه‌کار کردی؟",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "kokiri-1070-10df.json",
+   "id": "0x10DF",
+   "segment": 1,
+   "old": "هرکس وارد این جنگل شود،",
+   "new": "هر کس وارد این جنگل شود،",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "auto-safe",
+   "file": "rest-01.json",
+   "id": "0x0069",
+   "segment": 11,
+   "old": ", ",
+   "new": "، ",
+   "reason": "ویرگول لاتین"
+  },
+  {
+   "kind": "auto-safe",
+   "file": "rest-01.json",
+   "id": "0x0098",
+   "segment": 16,
+   "old": ", ",
+   "new": "، ",
+   "reason": "ویرگول لاتین"
+  },
+  {
+   "kind": "auto-safe",
+   "file": "rest-01.json",
+   "id": "0x009A",
+   "segment": 12,
+   "old": ", ",
+   "new": "، ",
+   "reason": "ویرگول لاتین"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-01.json",
+   "id": "0x00A1",
+   "segment": 2,
+   "old": "می‌توانی از آن به‌جای سلاح",
+   "new": "می‌توانی از آن به جای سلاح",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-01.json",
+   "id": "0x00DC",
+   "segment": 4,
+   "old": "به‌عنوان مهمات فلاخن",
+   "new": "به عنوان مهمات فلاخن",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-01.json",
+   "id": "0x00DF",
+   "segment": 1,
+   "old": "از آن‌ها به‌عنوان مهمات فلاخن",
+   "new": "از آن‌ها به عنوان مهمات فلاخن",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-01.json",
+   "id": "0x0139",
+   "segment": 0,
+   "old": "آن‌سوی این دیوار",
+   "new": "آن سوی این دیوار",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-01.json",
+   "id": "0x0166",
+   "segment": 1,
+   "old": "یک‌جوری فرق کرده...",
+   "new": "یک جوری فرق کرده...",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-01.json",
+   "id": "0x0184",
+   "segment": 0,
+   "old": "آن طرف یک ",
+   "new": "آن‌طرف یک ",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-02.json",
+   "id": "0x0218",
+   "segment": 2,
+   "old": "این طرف را نگاه کن!",
+   "new": "این‌طرف را نگاه کن!",
+   "reason": "هماهنگ با «آن‌طرف»"
+  },
+  {
+   "kind": "term",
+   "file": "rest-02.json",
+   "id": "0x030F",
+   "segment": 1,
+   "old": "مزاحم جناب جابو جابو نشوید!",
+   "new": "مزاحم جناب جابوجابو نشوید!",
+   "reason": "یکدستی نام Jabu-Jabu"
+  },
+  {
+   "kind": "term",
+   "file": "rest-02.json",
+   "id": "0x0315",
+   "segment": 0,
+   "old": "مزرعه لون لون",
+   "new": "مزرعه لون‌لون",
+   "reason": "یکدستی نام Lon Lon"
+  },
+  {
+   "kind": "term",
+   "file": "rest-02.json",
+   "id": "0x0339",
+   "segment": 1,
+   "old": "مزرعه لون لون",
+   "new": "مزرعه لون‌لون",
+   "reason": "یکدستی نام Lon Lon"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-02.json",
+   "id": "0x033A",
+   "segment": 2,
+   "old": "از این طرف به سوی ",
+   "new": "از این‌طرف به سوی ",
+   "reason": "هماهنگ با «آن‌طرف»"
+  },
+  {
+   "kind": "term",
+   "file": "rest-02.json",
+   "id": "0x033A",
+   "segment": 3,
+   "old": "مزرعه لون لون",
+   "new": "مزرعه لون‌لون",
+   "reason": "یکدستی نام Lon Lon"
+  },
+  {
+   "kind": "term",
+   "file": "rest-02.json",
+   "id": "0x0406",
+   "segment": 1,
+   "old": "با مانع در مزرعه لون لون را",
+   "new": "با مانع در مزرعه لون‌لون را",
+   "reason": "یکدستی نام Lon Lon"
+  },
+  {
+   "kind": "term",
+   "file": "rest-02.json",
+   "id": "0x0407",
+   "segment": 0,
+   "old": "می‌گویند مالون در مزرعه لون لون",
+   "new": "می‌گویند مالون در مزرعه لون‌لون",
+   "reason": "یکدستی نام Lon Lon"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x2041",
+   "segment": 0,
+   "old": "هی، لباس‌هایت! یک‌جور...",
+   "new": "هی، لباس‌هایت! یک جور...",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x2043",
+   "segment": 8,
+   "old": "هی‌هی!",
+   "new": "هی هی!",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x2043",
+   "segment": 13,
+   "old": "هی‌هی!",
+   "new": "هی هی!",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x2044",
+   "segment": 2,
+   "old": "هی‌هی!",
+   "new": "هی هی!",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x2044",
+   "segment": 5,
+   "old": "هی‌هی!",
+   "new": "هی هی!",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x2047",
+   "segment": 3,
+   "old": "شاهدخت را دیدی؟ هی‌هی!",
+   "new": "شاهدخت را دیدی؟ هی هی!",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x2047",
+   "segment": 5,
+   "old": "فوری به خانه برگشت. هی‌هی!",
+   "new": "فوری به خانه برگشت. هی هی!",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x205B",
+   "segment": 0,
+   "old": "هه‌هه... چون باختی",
+   "new": "هه هه... چون باختی",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x205C",
+   "segment": 0,
+   "old": "خیلی ممنونم. هه‌هه!",
+   "new": "خیلی ممنونم. هه هه!",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x2068",
+   "segment": 1,
+   "old": "! از این طرف!",
+   "new": "! از این‌طرف!",
+   "reason": "هماهنگ با «آن‌طرف»"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x2074",
+   "segment": 2,
+   "old": "عجیب است... یک‌جوری...",
+   "new": "عجیب است... یک جوری...",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x207E",
+   "segment": 9,
+   "old": "خب، امروز چه کار می‌کنی؟",
+   "new": "خب، امروز چه‌کار می‌کنی؟",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x2087",
+   "segment": 0,
+   "old": "هاها! شوخی کردم!",
+   "new": "ها ها! شوخی کردم!",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x208F",
+   "segment": 7,
+   "old": "حتما برای دیدنش بی‌تابی! هی‌هی!",
+   "new": "حتما برای دیدنش بی‌تابی! هی هی!",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "term",
+   "file": "rest-03.json",
+   "id": "0x3010",
+   "segment": 0,
+   "old": "متاسفم...",
+   "new": "متأسفم...",
+   "reason": "املای درست؛ «أ» در ۱۰ جای دیگر متن هست، پس در فونت وجود دارد"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x301C",
+   "segment": 27,
+   "old": "بکنی، هر چه بخواهی می‌دهم،",
+   "new": "بکنی، هرچه بخواهی می‌دهم،",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x3062",
+   "segment": 12,
+   "old": "باز چه کار هوشمندانه‌ای می‌کنی...",
+   "new": "باز چه‌کار هوشمندانه‌ای می‌کنی...",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x306E",
+   "segment": 6,
+   "old": "هر چه زودتر راهی به اتاقی",
+   "new": "هرچه زودتر راهی به اتاقی",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-03.json",
+   "id": "0x4002",
+   "segment": 1,
+   "old": "از این طرف! هو هو!",
+   "new": "از این‌طرف! هو هو!",
+   "reason": "هماهنگ با «آن‌طرف»"
+  },
+  {
+   "kind": "term",
+   "file": "rest-04.json",
+   "id": "0x400E",
+   "segment": 7,
+   "old": "تخت شاه زورا است. جابو جابو",
+   "new": "تخت شاه زورا است. جابوجابو",
+   "reason": "یکدستی نام Jabu-Jabu"
+  },
+  {
+   "kind": "auto-safe",
+   "file": "rest-04.json",
+   "id": "0x401B",
+   "segment": 9,
+   "old": ",",
+   "new": "،",
+   "reason": "ویرگول لاتین"
+  },
+  {
+   "kind": "auto-safe",
+   "file": "rest-04.json",
+   "id": "0x401B",
+   "segment": 14,
+   "old": ",",
+   "new": "،",
+   "reason": "ویرگول لاتین"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-04.json",
+   "id": "0x402C",
+   "segment": 1,
+   "old": "ماجراجویی به دردت خورد؟ هی‌هی!",
+   "new": "ماجراجویی به دردت خورد؟ هی هی!",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-04.json",
+   "id": "0x405C",
+   "segment": 0,
+   "old": "با ۲۰ روپیه، هرچقدر می‌خواهی بردار.",
+   "new": "با ۲۰ روپیه، هر چقدر می‌خواهی بردار.",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-04.json",
+   "id": "0x4080",
+   "segment": 1,
+   "old": "هرچقدر می‌خواهی ماهی بگیری. ولی",
+   "new": "هر چقدر می‌خواهی ماهی بگیری. ولی",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-04.json",
+   "id": "0x4093",
+   "segment": 3,
+   "old": "هفت سال؟! این‌همه وقت",
+   "new": "هفت سال؟! این همه وقت",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-04.json",
+   "id": "0x5012",
+   "segment": 8,
+   "old": "یک‌جوری مرا یاد...",
+   "new": "یک جوری مرا یاد...",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-04.json",
+   "id": "0x5013",
+   "segment": 8,
+   "old": "یک‌جوری مرا یاد",
+   "new": "یک جوری مرا یاد",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "auto-safe",
+   "file": "rest-04.json",
+   "id": "0x5048",
+   "segment": 2,
+   "old": ",",
+   "new": "،",
+   "reason": "ویرگول لاتین"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x508A",
+   "segment": 0,
+   "old": "هی‌هی...",
+   "new": "هی هی...",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x508D",
+   "segment": 0,
+   "old": "آن مرد تنبل یک‌جورهایی",
+   "new": "آن مرد تنبل یک جورهایی",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x6007",
+   "segment": 7,
+   "old": "یک‌جوری محبتت را جبران می‌کنیم!",
+   "new": "یک جوری محبتت را جبران می‌کنیم!",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x6007",
+   "segment": 14,
+   "old": "همین جا",
+   "new": "همین‌جا",
+   "reason": "شیوهٔ معیار"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x6035",
+   "segment": 1,
+   "old": "هه‌هه... ببین آن بچه کوچولو",
+   "new": "هه هه... ببین آن بچه کوچولو",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x6039",
+   "segment": 11,
+   "old": "هه‌هه...",
+   "new": "هه هه...",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x606B",
+   "segment": 2,
+   "old": "آن طرف چه کار",
+   "new": "آن‌طرف چه‌کار",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x6076",
+   "segment": 0,
+   "old": "هه‌هه.",
+   "new": "هه هه.",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x607A",
+   "segment": 10,
+   "old": "هوهو! ",
+   "new": "هو هو! ",
+   "reason": "یکدستی صدای جغد"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x6084",
+   "segment": 0,
+   "old": "هه‌هه.",
+   "new": "هه هه.",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x6086",
+   "segment": 9,
+   "old": "از همین جا می‌بینی‌اش.",
+   "new": "از همین‌جا می‌بینی‌اش.",
+   "reason": "شیوهٔ معیار"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x6086",
+   "segment": 13,
+   "old": "هه‌هه!",
+   "new": "هه هه!",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "term",
+   "file": "rest-05.json",
+   "id": "0x7016",
+   "segment": 1,
+   "old": "مزرعه لون لون",
+   "new": "مزرعه لون‌لون",
+   "reason": "یکدستی نام Lon Lon"
+  },
+  {
+   "kind": "term",
+   "file": "rest-05.json",
+   "id": "0x7017",
+   "segment": 1,
+   "old": "مزرعه لون لون",
+   "new": "مزرعه لون‌لون",
+   "reason": "یکدستی نام Lon Lon"
+  },
+  {
+   "kind": "term",
+   "file": "rest-05.json",
+   "id": "0x701B",
+   "segment": 6,
+   "old": "لون لون می‌گردی؟",
+   "new": "لون‌لون می‌گردی؟",
+   "reason": "یکدستی نام Lon Lon"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x7022",
+   "segment": 5,
+   "old": "هاها!",
+   "new": "ها ها!",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x7025",
+   "segment": 3,
+   "old": "هی‌هی...",
+   "new": "هی هی...",
+   "reason": "یکدستی صدای خنده"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x7057",
+   "segment": 0,
+   "old": "وقتی شرارت بر همه جا فرمان براند،",
+   "new": "وقتی شرارت بر همه‌جا فرمان براند،",
+   "reason": "یکدستی"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-05.json",
+   "id": "0x705C",
+   "segment": 17,
+   "old": "که با آن بر همه چیز فرمان می‌راند.",
+   "new": "که با آن بر همه‌چیز فرمان می‌راند.",
+   "reason": "شیوهٔ معیار"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-06.json",
+   "id": "0x708D",
+   "segment": 4,
+   "old": "زلداست. همه چیز درست همان‌طور",
+   "new": "زلداست. همه‌چیز درست همان‌طور",
+   "reason": "شیوهٔ معیار"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-06.json",
+   "id": "0x713A",
+   "segment": 0,
+   "old": "امروز همه چیز روبه‌راه است!",
+   "new": "امروز همه‌چیز روبه‌راه است!",
+   "reason": "شیوهٔ معیار"
+  },
+  {
+   "kind": "spacing",
+   "file": "rest-06.json",
+   "id": "0x714E",
+   "segment": 3,
+   "old": "با این نفرین و همه چیز...",
+   "new": "با این نفرین و همه‌چیز...",
+   "reason": "شیوهٔ معیار"
+  }
+ ]
+}
