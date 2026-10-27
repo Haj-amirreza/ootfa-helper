@@ -1,0 +1,9 @@
+{
+  "note_fa": "اصطلاح‌هایی که در واژه‌نامهٔ اصلی نیستند ولی در متن‌ها به چند شکل آمده‌اند. شکل target بر اساس بیشترین کاربرد فعلی انتخاب شده و قابل تغییر است.",
+  "terms": [
+    {"source": "Triforce", "target": "تری‌فورس", "variants": ["ترای‌فورس", "ترایفورس", "تریفورس"]},
+    {"source": "START (button)", "target": "شروع", "variants": ["START"]},
+    {"source": "Master Sword", "target": "شمشیر برتر", "variants": ["شمشیر اعظم", "شمشیر استاد"]},
+    {"source": "Piece of Heart", "target": "تکه قلب", "variants": ["تکهٔ قلب", "قطعه قلب"]}
+  ]
+}

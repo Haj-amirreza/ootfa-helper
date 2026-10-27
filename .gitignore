@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out/
+private/
+*.z64
+*.n64
+*.v64
