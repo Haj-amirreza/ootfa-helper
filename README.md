@@ -11,7 +11,14 @@
 | مسیر | کاربرد |
 |---|---|
 | `ootfa_qa/lint.py` | کنترل کیفیت خودکار ترجمه‌ها (قالب `ootfa-translation-segments-v1`) |
+| `ootfa_qa/apply_proposals.py` | اعمال پیشنهادها روی **کپی** ترجمه‌ها، با بررسی متن قبلی |
+| `proposals/consistency.json` | ۱۰۲ اصلاح یکدستی نام‌ها و فاصله‌گذاری |
+| `proposals/kokiri-review.json` | پیشنهادهای بازبینی دستی بخش کوکیری |
+| `proposals/glossary-additions.json` | ۳۰ اصطلاح برای اضافه شدن به واژه‌نامه |
+| `docs/review-kokiri.md` | گزارش بازبینی زبانی کوکیری |
+| `web/` | صفحهٔ وب فارسی برای اعمال پچ BPS در مرورگر |
 | `config/extra-terms.json` | اصطلاح‌های خارج از واژه‌نامه که چند شکل نوشتاری دارند |
+| `config/spacing-allow.json` | جفت‌واژه‌هایی که هشدار نادرست می‌دادند |
 | `reports/qa-report.md` | آخرین گزارش روی شاخهٔ `codex/ootfa-progress` |
 | `docs/codex-tasks.md` | تسک‌های آماده برای Codex |
 | `tests/` | آزمون‌ها (`python3 -m unittest discover -s tests`) |
@@ -28,6 +35,14 @@ python3 -m ootfa_qa.lint ../zelda/translations/fa/*.json \
 
 # نسخهٔ اصلاح‌شدهٔ بی‌خطر در پوشهٔ جدید (ورودی دست نمی‌خورد)
 python3 -m ootfa_qa.lint ../zelda/translations/fa/*.json --fix-dir out/fixed-2026-10-27
+```
+
+اعمال پیشنهادها روی کپی (فقط وقتی متن فعلی دقیقاً برابر `old` باشد):
+
+```bash
+python3 -m ootfa_qa.apply_proposals ../zelda/translations/fa \
+  proposals/consistency.json proposals/kokiri-review.json --out out/fa-proposed
+# فقط یک نوع: --kind term  یا  --kind spacing  یا  --kind auto-safe  یا  --kind manual
 ```
 
 کد خروج در صورت وجود «خطا» برابر ۱ است. با `--strict`، هشدارها هم باعث شکست می‌شوند تا بتوان از آن در CI استفاده کرد.
@@ -50,6 +65,13 @@ python3 -m ootfa_qa.lint ../zelda/translations/fa/*.json --fix-dir out/fixed-202
 برچسب‌های آزمایشی شانزده‌شانزدهی مثل `01a1` عمداً نادیده گرفته می‌شوند.
 
 `--fix-dir` فقط این موارد بی‌خطر را اصلاح می‌کند: حروف و ارقام عربی، نیم‌فاصلهٔ لبه، و «می/نمی». فاصله‌های ابتدا و انتهای قطعه حفظ می‌شوند، چون مرز کدهای کنترلی‌اند.
+
+## آزمون‌ها
+
+```bash
+python3 -m unittest discover -s tests   # ابزار پایتون
+node web/tests/test_bps.js              # پچ‌کنندهٔ وب
+```
 
 ## مجوز
 

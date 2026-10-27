@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اوکارینای زمان فارسی | اعمال پچ</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<style>
+  :root { --bg:#0f1a14; --card:#17271e; --line:#2c4636; --text:#eef5ee; --muted:#a8bdac; --gold:#e8c35a; --ok:#6fd08c; --err:#ff7a7a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Vazirmatn, Tahoma, sans-serif; background:radial-gradient(circle at top, #1d3426, var(--bg) 60%); color:var(--text); min-height:100vh; line-height:1.9; }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 18px 56px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; color: var(--gold); }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin-bottom: 16px; }
+  .step { display:flex; gap:12px; align-items:flex-start; }
+  .num { flex:none; width:32px; height:32px; border-radius:50%; background:var(--gold); color:#1a1a1a; display:grid; place-items:center; font-weight:800; }
+  .step h2 { font-size:1.05rem; margin:2px 0 8px; }
+  label.file { display:block; border:2px dashed var(--line); border-radius:12px; padding:18px; text-align:center; cursor:pointer; color:var(--muted); transition:.15s; }
+  label.file:hover, label.file.drag { border-color: var(--gold); color: var(--text); }
+  input[type=file] { display:none; }
+  .status { margin-top:10px; font-size:.92rem; min-height:1.6em; }
+  .ok { color: var(--ok); } .err { color: var(--err); } .muted { color: var(--muted); }
+  button { width:100%; font:inherit; font-weight:800; font-size:1.05rem; padding:14px; border:0; border-radius:12px; background:var(--gold); color:#1a1a1a; cursor:pointer; }
+  button:disabled { background:#4a5a4f; color:#8fa093; cursor:not-allowed; }
+  details { margin-top: 10px; } summary { cursor:pointer; color: var(--gold); }
+  code { direction:ltr; unicode-bidi:embed; background:#0c140f; padding:1px 6px; border-radius:6px; font-size:.85em; }
+  .note { font-size:.88rem; color:var(--muted); }
+  ul { padding-inline-start: 20px; margin: 6px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>افسانهٔ زلدا: اوکارینای زمان — فارسی</h1>
+  <p class="sub">پچ ترجمهٔ فارسی را روی ROM خودتان اعمال کنید. همه‌چیز <b>داخل مرورگر شما</b> انجام می‌شود و هیچ فایلی آپلود نمی‌شود.</p>
+
+  <div class="card step">
+    <div class="num">۱</div>
+    <div style="flex:1">
+      <h2>ROM اصلی خودتان را انتخاب کنید</h2>
+      <label class="file" id="romDrop">فایل <code>.z64</code> / <code>.n64</code> / <code>.v64</code> — نسخهٔ آمریکا ۱٫۰
+        <input type="file" id="rom" accept=".z64,.n64,.v64,.rom,.bin">
+      </label>
+      <div class="status" id="romStatus"></div>
+    </div>
+  </div>
+
+  <div class="card step">
+    <div class="num">۲</div>
+    <div style="flex:1">
+      <h2>فایل پچ</h2>
+      <div class="status" id="patchStatus"><span class="muted">در حال بارگیری پچ همراه…</span></div>
+      <details>
+        <summary>استفاده از فایل پچ دیگر (<code>.bps</code>)</summary>
+        <label class="file" id="patchDrop" style="margin-top:8px">انتخاب فایل <code>.bps</code>
+          <input type="file" id="patch" accept=".bps">
+        </label>
+      </details>
+    </div>
+  </div>
+
+  <div class="card step">
+    <div class="num">۳</div>
+    <div style="flex:1">
+      <h2>ساخت ROM فارسی</h2>
+      <button id="go" disabled>اعمال پچ و دانلود</button>
+      <div class="status" id="goStatus"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:1.05rem;margin-top:0">اجرا روی شبیه‌ساز</h2>
+    <ul>
+      <li><b>اندروید:</b> M64Plus FZ یا RetroArch (هستهٔ Mupen64Plus-Next)</li>
+      <li><b>ویندوز:</b> Project64 یا simple64 یا RetroArch</li>
+    </ul>
+    <p class="note">ROM ساخته‌شده را با «Open ROM» در شبیه‌ساز باز کنید. ذخیره‌های قبلی نسخهٔ انگلیسی معمولاً سازگارند، ولی برای اطمینان بازی جدید شروع کنید.</p>
+    <details>
+      <summary>ROM من قبول نمی‌شود</summary>
+      <ul class="note">
+        <li>فقط نسخهٔ <b>آمریکا (NTSC) ۱٫۰</b> پشتیبانی می‌شود. نسخه‌های ۱٫۱، ۱٫۲، اروپا (PAL) و گیم‌کیوب کار نمی‌کنند.</li>
+        <li>ROM نباید از قبل پچ یا ترجمه شده باشد.</li>
+        <li>فرمت‌های <code>.z64</code>، <code>.n64</code> و <code>.v64</code> خودکار تشخیص داده می‌شوند.</li>
+      </ul>
+    </details>
+  </div>
+
+  <p class="note">این پروژهٔ غیررسمی طرفداران است و هیچ ارتباطی با Nintendo ندارد. این صفحه ROM پخش نمی‌کند؛ فقط تغییرات ترجمه را روی نسخهٔ خود شما اعمال می‌کند.</p>
+</main>
+<script src="bps.js"></script>
+<script>
+(() => {
+  "use strict";
+  // مسیر پچ همراه؛ هنگام انتشار، فایل پچ را کنار این صفحه بگذارید و نامش را اینجا بنویسید
+  const BUNDLED_PATCH = "ootfa.bps";
+  const OUTPUT_NAME = "Zelda-Ocarina-of-Time-Farsi.z64";
+  const B = window.OOTFA_BPS;
+  const $ = (id) => document.getElementById(id);
+  const fa = (n) => String(n).replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]);
+  const hex = (n) => n.toString(16).toUpperCase().padStart(8, "0");
+  const ERR = {
+    "not-n64": "این فایل ROM نینتندو ۶۴ نیست.",
+    "not-bps": "فایل پچ معتبر نیست (BPS نیست).",
+    "patch-corrupt": "فایل پچ خراب است. دوباره دانلودش کنید.",
+    "wrong-source": "این ROM با پچ جور نیست. نسخهٔ آمریکا ۱٫۰ و دست‌نخورده لازم است.",
+    "bad-output": "خروجی بررسی نشد. دوباره امتحان کنید."
+  };
+  let rom = null, patch = null, hdr = null;
+  const set = (el, cls, msg) => { el.className = "status " + cls; el.textContent = msg; };
+
+  function check() {
+    $("go").disabled = !(rom && patch);
+    if (rom && hdr) {
+      const c = B.crc32(rom.data);
+      if (c === hdr.sourceCrc) set($("romStatus"), "ok", `✓ ROM درست است (${rom.order}، ${fa((rom.data.length / 1048576).toFixed(0))} مگابایت)`);
+      else { set($("romStatus"), "err", ERR["wrong-source"] + ` (CRC32: ${hex(c)})`); $("go").disabled = true; }
+    }
+  }
+  function usePatch(bytes, label) {
+    try { hdr = B.readBpsHeader(bytes); patch = bytes; set($("patchStatus"), "ok", `✓ ${label}`); }
+    catch (e) { patch = hdr = null; set($("patchStatus"), "err", ERR[e.message] || e.message); }
+    check();
+  }
+  async function readFile(f) { return new Uint8Array(await f.arrayBuffer()); }
+
+  $("rom").addEventListener("change", async (ev) => {
+    const f = ev.target.files[0]; if (!f) return;
+    try { rom = B.toZ64(await readFile(f)); set($("romStatus"), "muted", "در حال بررسی…"); }
+    catch (e) { rom = null; set($("romStatus"), "err", ERR[e.message] || e.message); }
+    check();
+    if (rom && !hdr) set($("romStatus"), "ok", `ROM نینتندو ۶۴ (${rom.order}) خوانده شد.`);
+  });
+  $("patch").addEventListener("change", async (ev) => {
+    const f = ev.target.files[0]; if (f) usePatch(await readFile(f), `پچ «${f.name}» انتخاب شد`);
+  });
+  for (const [dropId, inputId] of [["romDrop", "rom"], ["patchDrop", "patch"]]) {
+    const d = $(dropId);
+    d.addEventListener("dragover", (e) => { e.preventDefault(); d.classList.add("drag"); });
+    d.addEventListener("dragleave", () => d.classList.remove("drag"));
+    d.addEventListener("drop", (e) => {
+      e.preventDefault(); d.classList.remove("drag");
+      const inp = $(inputId); inp.files = e.dataTransfer.files; inp.dispatchEvent(new Event("change"));
+    });
+  }
+  $("go").addEventListener("click", () => {
+    $("go").disabled = true; set($("goStatus"), "muted", "در حال ساخت…");
+    setTimeout(() => {
+      try {
+        const out = B.applyBps(rom.data, patch);
+        const url = URL.createObjectURL(new Blob([out], { type: "application/octet-stream" }));
+        const a = Object.assign(document.createElement("a"), { href: url, download: OUTPUT_NAME });
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 30000);
+        set($("goStatus"), "ok", `✓ ساخته شد: ${OUTPUT_NAME}`);
+      } catch (e) { set($("goStatus"), "err", ERR[e.message] || e.message); }
+      $("go").disabled = false;
+    }, 30);
+  });
+
+  fetch(BUNDLED_PATCH).then((r) => r.ok ? r.arrayBuffer() : Promise.reject())
+    .then((b) => usePatch(new Uint8Array(b), "پچ همراه آماده است"))
+    .catch(() => set($("patchStatus"), "muted", "پچ همراه پیدا نشد؛ فایل .bps را از بخش زیر انتخاب کنید."));
+})();
+</script>
+</body>
+</html>

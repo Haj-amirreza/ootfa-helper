@@ -97,3 +97,30 @@ class Cli(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Allow(unittest.TestCase):
+    def test_spacing_allow_suppresses(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "t.json"
+            p.write_text(json.dumps(entries(["تو هم"], ["توهم"]), ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(any(i.rule == "spacing-variant" for i in Linter().run([p])))
+            self.assertFalse(any(i.rule == "spacing-variant" for i in Linter(spacing_allow=["توهم"]).run([p])))
+
+
+class Proposals(unittest.TestCase):
+    def test_apply_checks_old_text_and_keeps_input(self):
+        from ootfa_qa.apply_proposals import apply
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d); src = d / "src"; src.mkdir()
+            original = json.dumps(entries(["هیچ وقت", "سلام"]), ensure_ascii=False)
+            (src / "a.json").write_text(original, encoding="utf-8")
+            props = [
+                {"kind": "spacing", "file": "a.json", "id": "0x0000", "segment": 0, "old": "هیچ وقت", "new": f"هیچ{Z}وقت"},
+                {"kind": "spacing", "file": "a.json", "id": "0x0000", "segment": 1, "old": "تغییرکرده", "new": "x"},
+            ]
+            applied, rejected, _ = apply(src, props, d / "out")
+            self.assertEqual((len(applied), len(rejected)), (1, 1))
+            self.assertEqual((src / "a.json").read_text(encoding="utf-8"), original)
+            out = json.loads((d / "out" / "a.json").read_text(encoding="utf-8"))
+            self.assertEqual(out["entries"][0]["texts"], [f"هیچ{Z}وقت", "سلام"])

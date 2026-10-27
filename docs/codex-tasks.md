@@ -4,21 +4,22 @@
 
 ---
 
-## تسک ۱: اعمال اصلاح‌های کنترل کیفیت (کم‌خطر، زود تمام می‌شود)
+## تسک ۱: اعمال اصلاح‌های یکدستی (کم‌خطر، زود تمام می‌شود)
 
 ```text
 docs/PROGRESS_FA.md و PROJECT_STATE.json را بخوان.
-گزارش https://github.com/Haj-amirreza/ootfa-helper/blob/main/reports/qa-report.md را بررسی کن
-و فقط این اصلاح‌ها را در translations/fa/ انجام بده:
-1. «ترای‌فورس» در 0x107E را به «تری‌فورس» تبدیل کن (۳۱ مورد دیگر همین شکل را دارند).
-2. «START» در 0x1039، 0x103A، 0x103B و 0x103D را با معادل فارسی‌ای که در بقیهٔ پیام‌ها برای
-   همین دکمه به کار رفته («شروع») جایگزین کن، مگر اینکه در موتور، START توکن نام دکمه باشد.
-   اگر توکن است، دست نزن و دلیلش را در PROGRESS بنویس.
-3. ویرگول لاتین «,» در 0x0069، 0x0098، 0x009A، 0x401B و 0x5048 را به «،» تبدیل کن.
-4. برای هر مورد spacing-variant، شکل پرکاربردتر را در همهٔ فایل‌ها یکدست کن. «توهم» و «راهم» را
-   دستی بررسی کن، چون ممکن است واژهٔ مستقل باشند.
-اسکلت کدهای کنترلی و تعداد قطعه‌های هر پیام نباید تغییر کند. ootfa translation-check و همهٔ
-آزمون‌ها را اجرا کن. سپس checkpoint بگیر، commit کن و push کن.
+مخزن https://github.com/Haj-amirreza/ootfa-helper را در یک مسیر موقت clone کن (نه داخل مخزن ZELDA).
+1. اجرا کن:
+   python3 -m ootfa_qa.apply_proposals translations/fa \
+     <helper>/proposals/consistency.json <helper>/proposals/kokiri-review.json --out /tmp/fa-proposed
+   اسکریپت فقط وقتی تغییری اعمال می‌کند که متن فعلی دقیقاً برابر old باشد و ورودی را تغییر نمی‌دهد.
+2. اگر موتور برای «START» توکن یا رفتار ویژه دارد، آن ۴ مورد را کنار بگذار
+   (--kind spacing --kind auto-safe --kind manual و موارد term را جدا بررسی کن) و دلیلش را بنویس.
+3. فایل‌های /tmp/fa-proposed را با translations/fa مقایسه کن (diff). اگر تعداد قطعه‌ها و
+   کدهای کنترلی دست‌نخورده‌اند، آن‌ها را جایگزین کن.
+4. اصطلاح‌های <helper>/proposals/glossary-additions.json را به translations/fa/glossary.json اضافه کن.
+5. ootfa translation-check و همهٔ آزمون‌ها را اجرا کن. ROMهای v1 تا v0.4 را دوباره نساز.
+   این تغییر فقط روی پیش‌نویس‌هاست. سپس checkpoint بگیر، commit کن و push کن.
 ```
 
 ## تسک ۲: افزودن کنترل کیفیت به آزمون‌های مخزن اصلی

@@ -55,11 +55,13 @@ def safe_fix(text: str) -> str:
 
 class Linter:
     def __init__(self, glossary: dict | None = None, extra_terms: dict | None = None,
-                 max_segment_chars: int = 30, colloquial: list[str] | None = None):
+                 max_segment_chars: int = 30, colloquial: list[str] | None = None,
+                 spacing_allow: list[str] | None = None):
         self.glossary = glossary or {"terms": []}
         self.extra_terms = extra_terms or {"terms": []}
         self.max_segment_chars = max_segment_chars
         self.colloquial = colloquial if colloquial is not None else DEFAULT_COLLOQUIAL
+        self.spacing_allow = set(spacing_allow or [])
         self.issues: list[Issue] = []
         self.segments: list[tuple[str, str, int, str]] = []
         self.n_entries = 0
@@ -122,7 +124,7 @@ class Linter:
             for joined in (a + b, a + ZWNJ + b):
                 if tokens.get(joined):
                     forms[joined] = tokens[joined]
-            if len(forms) > 1:
+            if len(forms) > 1 and not (set(forms) & self.spacing_allow):
                 best = max(forms, key=forms.get)
                 desc = "، ".join(f"«{f}»×{c}" for f, c in sorted(forms.items(), key=lambda x: -x[1]))
                 self._add("warning", "spacing-variant", "*", "*", None, desc,
@@ -201,6 +203,7 @@ def main(argv=None):
     ap.add_argument("files", nargs="+", type=Path)
     ap.add_argument("--glossary", type=Path)
     ap.add_argument("--extra-terms", type=Path, default=Path(__file__).resolve().parent.parent / "config" / "extra-terms.json")
+    ap.add_argument("--spacing-allow", type=Path, default=Path(__file__).resolve().parent.parent / "config" / "spacing-allow.json")
     ap.add_argument("--max-segment-chars", type=int, default=30)
     ap.add_argument("--json", type=Path, help="خروجی کامل JSON")
     ap.add_argument("--markdown", type=Path, help="گزارش Markdown")
@@ -212,7 +215,8 @@ def main(argv=None):
     files = [f for f in a.files if f.name != "glossary.json" and f.name != "ui-labels.json"]
     glossary = json.loads(a.glossary.read_text(encoding="utf-8")) if a.glossary else None
     extra = json.loads(a.extra_terms.read_text(encoding="utf-8")) if a.extra_terms and a.extra_terms.exists() else None
-    lin = Linter(glossary, extra, a.max_segment_chars)
+    allow = json.loads(a.spacing_allow.read_text(encoding="utf-8"))["forms"] if a.spacing_allow and a.spacing_allow.exists() else None
+    lin = Linter(glossary, extra, a.max_segment_chars, spacing_allow=allow)
     issues = lin.run(files)
     n_entries = lin.n_entries
     if a.json:
