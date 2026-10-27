@@ -76,3 +76,10 @@ node web/tests/test_bps.js              # پچ‌کنندهٔ وب
 ## مجوز
 
 MIT
+
+## گزارش جاشدن متن
+
+- `reports/fit-report.md`: خلاصهٔ فارسی. ۱۰۸۹ پیام کامپایل شد و ۳۸۸ ردِ «۴ خط» از خودِ منبع می‌آیند.
+- `reports/fit-report.json` و `reports/fit-unsupported.json`: فقط شناسه و عدد.
+- `ootfa_qa/fit_report.py`: همین گزارش را روی ROM خودتان دوباره می‌سازد. به `src` مخزن ZELDA نیاز دارد.
+- `proposals/layout-width.json`: کوتاه‌سازی اندازه‌گیری‌شده برای ۴ خطِ پهن‌تر از ۲۴۰px.
