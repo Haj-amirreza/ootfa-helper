@@ -5,7 +5,8 @@
 | شخصیت | وضعیت | فایل‌ها |
 |---|---|---|
 | ناوی (Navi) | مصوب؛ گزینه D | navi.md / navi.json / navi.txt |
-| درخت کهن دکو (Great Deku Tree) | گزینه‌ها آماده؛ انتخاب باز | great-deku-tree.md / great-deku-tree.json / great-deku-tree.txt |
+| درخت کهن دکو (Great Deku Tree) | مصوب؛ گزینه A | great-deku-tree.md / great-deku-tree.json / great-deku-tree.txt |
+| شاهدخت زلدا (Princess Zelda) | مصوب؛ گزینه D | princess-zelda.md / princess-zelda.json / princess-zelda.txt |
 
 ## قواعد
 - انتخاب کاربر بر پیشنهاد دستیار اولویت دارد؛ گزینه‌های تأییدنشده هرگز مصوب قلمداد نشوند.
