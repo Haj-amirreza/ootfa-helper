@@ -20,6 +20,7 @@
 | نابورو (Nabooru) | مصوب؛ گزینه D | nabooru.md / nabooru.json / nabooru.txt |
 | تالون (Talon) | مصوب؛ گزینه D | talon.md / talon.json / talon.txt |
 | اینگو (Ingo) | مصوب؛ گزینه D | ingo.md / ingo.json / ingo.txt |
+| پادشاه زورا (King Zora) | مصوب؛ گزینه D | king-zora.md / king-zora.json / king-zora.txt |
 
 ## قواعد
 - انتخاب کاربر بر پیشنهاد دستیار اولویت دارد؛ گزینه‌های تأییدنشده هرگز مصوب قلمداد نشوند.
