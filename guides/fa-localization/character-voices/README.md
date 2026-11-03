@@ -18,6 +18,7 @@
 | میدو (Mido) | مصوب؛ گزینه D | mido.md / mido.json / mido.txt |
 | مالون (Malon) | مصوب؛ ترکیبی اختصاصی؛ Fairy Boy = پسر جنگلی | malon.md / malon.json / malon.txt |
 | نابورو (Nabooru) | مصوب؛ گزینه D | nabooru.md / nabooru.json / nabooru.txt |
+| تالون (Talon) | مصوب؛ گزینه D | talon.md / talon.json / talon.txt |
 
 ## قواعد
 - انتخاب کاربر بر پیشنهاد دستیار اولویت دارد؛ گزینه‌های تأییدنشده هرگز مصوب قلمداد نشوند.
