@@ -9,6 +9,7 @@
 | شاهدخت زلدا (Princess Zelda) | مصوب؛ گزینه D | princess-zelda.md / princess-zelda.json / princess-zelda.txt |
 | شیخ (Sheik) | مصوب؛ گزینه D | sheik.md / sheik.json / sheik.txt |
 | گانون‌دورف (Ganondorf) | مصوب؛ سبک اختصاصی وفادار به متن اصلی | ganondorf.md / ganondorf.json / ganondorf.txt |
+| ساریا (Saria) | مصوب؛ گزینه D | saria.md / saria.json / saria.txt |
 
 ## قواعد
 - انتخاب کاربر بر پیشنهاد دستیار اولویت دارد؛ گزینه‌های تأییدنشده هرگز مصوب قلمداد نشوند.
