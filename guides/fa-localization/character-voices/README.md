@@ -21,6 +21,7 @@
 | تالون (Talon) | مصوب؛ گزینه D | talon.md / talon.json / talon.txt |
 | اینگو (Ingo) | مصوب؛ گزینه D | ingo.md / ingo.json / ingo.txt |
 | پادشاه زورا (King Zora) | مصوب؛ گزینه D | king-zora.md / king-zora.json / king-zora.txt |
+| دامپه (Dampé) | مصوب؛ گزینه D؛ زنده و روح | dampe.md / dampe.json / dampe.txt |
 
 ## قواعد
 - انتخاب کاربر بر پیشنهاد دستیار اولویت دارد؛ گزینه‌های تأییدنشده هرگز مصوب قلمداد نشوند.
