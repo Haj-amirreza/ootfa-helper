@@ -2,8 +2,8 @@
   "id": "great-deku-tree",
   "name_fa": "درخت کهن دکو",
   "name_en": "Great Deku Tree",
-  "status": "pending_user_selection",
-  "selected_option": null,
+  "status": "approved",
+  "selected_option": "A",
   "traits": [
     "کهنسال",
     "خردمند",
@@ -61,5 +61,25 @@
   ],
   "assistant_recommendation": "D با گرایش به C در روایت‌های اسطوره‌ای",
   "examples_are_original_game_quotes": false,
-  "notes": "گزینه‌ها صرفاً پیشنهادند؛ هیچ‌کدام تا تأیید کاربر مصوب نیستند."
+  "notes": "گزینهٔ A به تأیید کاربر رسیده است. گزینه‌های B/C/D صرفاً بدیل‌های ردنشده اما غیرمصوب‌اند. نمونه‌ها بازآفرینی‌اند و متن واقعی بازی نیستند. حفظ معنای متن اصلی، اصطلاحات و محدودیت‌های N64 الزامی است.",
+  "selected_voice": "کهن و حماسی",
+  "contextual_flexibility": true,
+  "context_rules": [
+    {
+      "context": "روایت تاریخ و سرنوشت",
+      "tone": "فاخر، کهن، حماسی و باوقار"
+    },
+    {
+      "context": "گفت‌وگو با لینک",
+      "tone": "کهن و متین با گرمای پدرانه؛ نه خشک یا متکبر"
+    },
+    {
+      "context": "هشدار فوری",
+      "tone": "کوتاه، مقتدر و روشن؛ کاهش آرایه‌های ادبی"
+    },
+    {
+      "context": "لحظات پایانی و وداع",
+      "tone": "آرام، اندوهگین و باشکوه، بدون تصنع"
+    }
+  ]
 }
