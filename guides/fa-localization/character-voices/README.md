@@ -7,6 +7,7 @@
 | ناوی (Navi) | مصوب؛ گزینه D | navi.md / navi.json / navi.txt |
 | درخت کهن دکو (Great Deku Tree) | مصوب؛ گزینه A | great-deku-tree.md / great-deku-tree.json / great-deku-tree.txt |
 | شاهدخت زلدا (Princess Zelda) | مصوب؛ گزینه D | princess-zelda.md / princess-zelda.json / princess-zelda.txt |
+| شیخ (Sheik) | مصوب؛ گزینه D | sheik.md / sheik.json / sheik.txt |
 
 ## قواعد
 - انتخاب کاربر بر پیشنهاد دستیار اولویت دارد؛ گزینه‌های تأییدنشده هرگز مصوب قلمداد نشوند.
