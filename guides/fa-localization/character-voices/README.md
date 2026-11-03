@@ -10,6 +10,7 @@
 | شیخ (Sheik) | مصوب؛ گزینه D | sheik.md / sheik.json / sheik.txt |
 | گانون‌دورف (Ganondorf) | مصوب؛ سبک اختصاصی وفادار به متن اصلی | ganondorf.md / ganondorf.json / ganondorf.txt |
 | ساریا (Saria) | مصوب؛ گزینه D | saria.md / saria.json / saria.txt |
+| شاهدخت روتو (Princess Ruto) | مصوب؛ گزینه A | ruto.md / ruto.json / ruto.txt |
 
 ## قواعد
 - انتخاب کاربر بر پیشنهاد دستیار اولویت دارد؛ گزینه‌های تأییدنشده هرگز مصوب قلمداد نشوند.
