@@ -23,6 +23,8 @@
 | پادشاه زورا (King Zora) | مصوب؛ گزینه D | king-zora.md / king-zora.json / king-zora.txt |
 | دامپه (Dampé) | مصوب؛ گزینه D؛ زنده و روح | dampe.md / dampe.json / dampe.txt |
 
+| نقاب‌فروش شادمان (Happy Mask Salesman) | مصوب؛ گزینه D | happy-mask-salesman.md / happy-mask-salesman.json / happy-mask-salesman.txt |
+
 ## قواعد
 - انتخاب کاربر بر پیشنهاد دستیار اولویت دارد؛ گزینه‌های تأییدنشده هرگز مصوب قلمداد نشوند.
 - لحن به شخصیت، مخاطب، مرحلهٔ داستان و موقعیت وابسته است.
