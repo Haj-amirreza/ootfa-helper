@@ -19,6 +19,7 @@
 | مالون (Malon) | مصوب؛ ترکیبی اختصاصی؛ Fairy Boy = پسر جنگلی | malon.md / malon.json / malon.txt |
 | نابورو (Nabooru) | مصوب؛ گزینه D | nabooru.md / nabooru.json / nabooru.txt |
 | تالون (Talon) | مصوب؛ گزینه D | talon.md / talon.json / talon.txt |
+| اینگو (Ingo) | مصوب؛ گزینه D | ingo.md / ingo.json / ingo.txt |
 
 ## قواعد
 - انتخاب کاربر بر پیشنهاد دستیار اولویت دارد؛ گزینه‌های تأییدنشده هرگز مصوب قلمداد نشوند.
