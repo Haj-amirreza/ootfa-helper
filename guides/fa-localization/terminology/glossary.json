@@ -1,0 +1,1531 @@
+{
+  "schema_version": "1.0",
+  "project": "The Legend of Zelda: Ocarina of Time — Persian N64 localization",
+  "repository": "Haj-amirreza/ootfa-helper",
+  "snapshot_date": "2026-11-03",
+  "source": "User-approved selections in conversation; NOT extracted automatically from ROM.",
+  "coverage": {
+    "numbered_entries": 82,
+    "approved_numbered_entries": 81,
+    "open_numbered_entries": [
+      9
+    ],
+    "next_id": 83,
+    "last_planned_id": 99
+  },
+  "legend": {
+    "approved": "نام اصلی مورد تأیید کاربر",
+    "open": "هنوز تعیین نشده",
+    "alternative": "گزینهٔ دوم و بعدی؛ ممکن است بدیل تأییدشده، سابقهٔ پیشنهاد یا گزینهٔ ردنشده باشد؛ به‌معنای نام اصلی یا تأیید خودکار نیست"
+  },
+  "entries": [
+    {
+      "id": 1,
+      "source": "Hyrule",
+      "primary": "هایرول",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 2,
+      "source": "Ganondorf",
+      "primary": "گانون‌دورف",
+      "alternatives": [],
+      "notes": "نام فرم انسانی گانون؛ نام گانون به‌صورت جداگانه ثبت شود.",
+      "state": "approved"
+    },
+    {
+      "id": 2,
+      "source": "Ganon",
+      "primary": "گانون",
+      "alternatives": [],
+      "notes": "شکل دیگر نام/هیئت هیولایی گانون‌دورف.",
+      "state": "approved"
+    },
+    {
+      "id": 3,
+      "source": "Great Deku Tree",
+      "primary": "درخت کهن دکو",
+      "alternatives": [],
+      "notes": "لحن پیر خردمند و پدرانه.",
+      "state": "approved"
+    },
+    {
+      "id": 4,
+      "source": "Princess (Zelda / Ruto)",
+      "primary": "شاهدخت",
+      "alternatives": [],
+      "notes": "عنوان برای شاهدخت زلدا یا روتو متناسب با متن.",
+      "state": "approved"
+    },
+    {
+      "id": 5,
+      "source": "Sheik",
+      "primary": "شیخ",
+      "alternatives": [],
+      "notes": "شخصیت؛ مستقل از قوم شیخ (شمارهٔ ۷۴).",
+      "state": "approved"
+    },
+    {
+      "id": 6,
+      "source": "Navi",
+      "primary": "ناوی",
+      "alternatives": [
+        {
+          "value": "پری راهنما",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "ناوی نام خاص است؛ «پری راهنما» وصف اوست. لحن صمیمی و پرانرژی.",
+      "state": "approved"
+    },
+    {
+      "id": 7,
+      "source": "Kaepora Gaebora",
+      "primary": "کپورا گبورا",
+      "alternatives": [
+        {
+          "value": "جغد دانا",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "جغد دانا عنوان وصفی؛ پیر و پرحرف.",
+      "state": "approved"
+    },
+    {
+      "id": 8,
+      "source": "Rauru",
+      "primary": "رائورا",
+      "alternatives": [
+        {
+          "value": "پیر خرد",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "«پیر خرد» لقب وصفی شخصیت.",
+      "state": "approved"
+    },
+    {
+      "id": 8,
+      "source": "Impa",
+      "primary": "ایمپا",
+      "alternatives": [
+        {
+          "value": "نگهبان سایه‌ها",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "«نگهبان سایه‌ها» عنوان وصفی.",
+      "state": "approved"
+    },
+    {
+      "id": 9,
+      "source": "Biggoron",
+      "primary": null,
+      "alternatives": [],
+      "notes": "باز؛ «گورون اژدرپیکر» مطرح شده اما تأیید نشده است.",
+      "state": "open"
+    },
+    {
+      "id": 10,
+      "source": "King Zora",
+      "primary": "پادشاه زورا",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 11,
+      "source": "Koume and Kotake",
+      "primary": "عجوج و معجوج",
+      "alternatives": [
+        {
+          "value": "خواهران کین‌افروز",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "عجوج و معجوج نام منتخب؛ عنوان خواهران کین‌افروز.",
+      "state": "approved"
+    },
+    {
+      "id": 11,
+      "source": "Twinrova",
+      "primary": "زم‌اخگر",
+      "alternatives": [
+        {
+          "value": "عجوزهٔ هزارنفرین",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "نام و لقب جدا؛ ارتباط با دو خواهر.",
+      "state": "approved"
+    },
+    {
+      "id": 12,
+      "source": "Happy Mask Salesman",
+      "primary": "نقاب‌فروش شادمان",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 13,
+      "source": "Dampé",
+      "primary": "دامپه",
+      "alternatives": [
+        {
+          "value": "گوربان",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "پاسبان خفتگان",
+          "priority": 3,
+          "status": "alternative"
+        }
+      ],
+      "notes": "«گوربان» عنوان کوتاه مصوب؛ «پاسبان خفتگان» لقب بلند جایگزین.",
+      "state": "approved"
+    },
+    {
+      "id": 14,
+      "source": "Ingo",
+      "primary": "اینگو",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 14,
+      "source": "Talon",
+      "primary": "تالون",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 14,
+      "source": "Malon",
+      "primary": "مالون",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 15,
+      "source": "Kokiri Forest",
+      "primary": "بیشهٔ بی‌خزان",
+      "alternatives": [],
+      "notes": "نام مکان؛ با معبد جنگل اشتباه نشود.",
+      "state": "approved"
+    },
+    {
+      "id": 15,
+      "source": "Kokiri / Kokiri people",
+      "primary": "بیشه‌زادان",
+      "alternatives": [
+        {
+          "value": "کوکیری",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "نام ادبی منتخب؛ نام اصلی کوکیری نیز در اطلاعات زمینه‌ای محفوظ.",
+      "state": "approved"
+    },
+    {
+      "id": 16,
+      "source": "Lost Woods",
+      "primary": "بیشهٔ سرگردانی",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 17,
+      "source": "Sacred Forest Meadow",
+      "primary": "حریم سپند بیشه",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 18,
+      "source": "Hyrule Field",
+      "primary": "دشت هایرول",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 19,
+      "source": "Hyrule Castle",
+      "primary": "کاخ هایرول",
+      "alternatives": [],
+      "notes": "«دژ» برای این مکان به کار نرود؛ دژ گانون مستقل است.",
+      "state": "approved"
+    },
+    {
+      "id": 20,
+      "source": "Temple of Time",
+      "primary": "معبد زمان",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 21,
+      "source": "Death Mountain",
+      "primary": "کوهستان مرگ",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 22,
+      "source": "Zora's Domain",
+      "primary": "قلمرو زورا",
+      "alternatives": [
+        {
+          "value": "قلمرو آب‌زادان",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "زورا نام اصلی قوم؛ آب‌زادان معادل ادبی.",
+      "state": "approved"
+    },
+    {
+      "id": 23,
+      "source": "Gerudo Valley",
+      "primary": "درهٔ گرودو",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 23,
+      "source": "Gerudo Fortress",
+      "primary": "دژ گرودو",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 24,
+      "source": "Haunted Wasteland",
+      "primary": "برهوت نفرین‌شده",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 25,
+      "source": "Desert Colossus",
+      "primary": "تندیس عظیم صحرا",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 26,
+      "source": "Lon Lon Ranch",
+      "primary": "چراگاه لون‌لون",
+      "alternatives": [],
+      "notes": "برای کل چراگاه؛ اصطبل لون‌لون فقط برای ساختمان اصطبل.",
+      "state": "approved"
+    },
+    {
+      "id": 26,
+      "source": "Lon Lon Stable / stable building",
+      "primary": "اصطبل لون‌لون",
+      "alternatives": [],
+      "notes": "کاربرد محدود به خود ساختمان؛ معادل Ranch نیست.",
+      "state": "approved"
+    },
+    {
+      "id": 27,
+      "source": "Kakariko Village",
+      "primary": "دهکدهٔ کاکاریکو",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 28,
+      "source": "Sacred Realm",
+      "primary": "قلمرو مقدس",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 29,
+      "source": "Chamber of Sages",
+      "primary": "محفل فرزانگان",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 30,
+      "source": "Inside the Deku Tree",
+      "primary": "درون درخت کهن دکو",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 31,
+      "source": "Dodongo's Cavern",
+      "primary": "آشیانهٔ دودونگو",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 32,
+      "source": "Inside Jabu-Jabu's Belly",
+      "primary": "درون جابوجابو",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 33,
+      "source": "Forest Temple",
+      "primary": "معبد جنگل",
+      "alternatives": [],
+      "notes": "در عنوان معبد، «جنگل» قطعی است نه «بیشه».",
+      "state": "approved"
+    },
+    {
+      "id": 33,
+      "source": "Fire Temple",
+      "primary": "معبد آتش",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 33,
+      "source": "Water Temple",
+      "primary": "معبد آب",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 34,
+      "source": "Shadow Temple",
+      "primary": "معبد سایه",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 34,
+      "source": "Spirit Temple",
+      "primary": "معبد روح",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 35,
+      "source": "Bottom of the Well",
+      "primary": "قعر چاه",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 36,
+      "source": "Ice Cavern",
+      "primary": "دخمهٔ یخی",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 37,
+      "source": "Ganon's Castle",
+      "primary": "دژ گانون",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 38,
+      "source": "Triforce",
+      "primary": "سه فروغ",
+      "alternatives": [],
+      "notes": "لقب «سه فروغ ازلی» فقط پیشنهاد است، نه عنوان مصوب.",
+      "state": "approved"
+    },
+    {
+      "id": 39,
+      "source": "Triforce of Power",
+      "primary": "فروغ قدرت",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 39,
+      "source": "Triforce of Wisdom",
+      "primary": "فروغ بصیرت",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 39,
+      "source": "Triforce of Courage",
+      "primary": "فروغ شجاعت",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 40,
+      "source": "Master Sword",
+      "primary": "شمشیر برین",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 41,
+      "source": "Spiritual Stone",
+      "primary": "گوهر روحانی",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 42,
+      "source": "Kokiri's Emerald",
+      "primary": "زمرد بیشه‌زادان",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 42,
+      "source": "Goron's Ruby",
+      "primary": "یاقوت گورون‌ها",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 42,
+      "source": "Zora's Sapphire",
+      "primary": "لاجورد آب‌زادان",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 43,
+      "source": "Sage",
+      "primary": "فرزانه",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 43,
+      "source": "Seven Sages",
+      "primary": "هفت فرزانه",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 44,
+      "source": "Medallion",
+      "primary": "نشان",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 45,
+      "source": "Din (goddess)",
+      "primary": "آذر",
+      "alternatives": [],
+      "notes": "عنوان فقط «الهه»؛ نه ایزد و نه ایزدبانو.",
+      "state": "approved"
+    },
+    {
+      "id": 45,
+      "source": "Nayru (goddess)",
+      "primary": "آناهید",
+      "alternatives": [],
+      "notes": "عنوان فقط «الهه».",
+      "state": "approved"
+    },
+    {
+      "id": 45,
+      "source": "Farore (goddess)",
+      "primary": "آرمیتا",
+      "alternatives": [],
+      "notes": "عنوان فقط «الهه».",
+      "state": "approved"
+    },
+    {
+      "id": 46,
+      "source": "Din's Fire",
+      "primary": "آتش آذر",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 46,
+      "source": "Nayru's Love",
+      "primary": "مهر آناهید",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 46,
+      "source": "Farore's Wind",
+      "primary": "نسیم آرمیتا",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 47,
+      "source": "Great Fairy",
+      "primary": "پری بانو",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 48,
+      "source": "Fairy Fountain",
+      "primary": "آبگیر پریان",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 48,
+      "source": "Great Fairy's Fountain",
+      "primary": "آستان پری بانو",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 49,
+      "source": "Gossip Stone",
+      "primary": "سنگ نجواگر",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 50,
+      "source": "Hylian / Hylians",
+      "primary": "هایلیان / هایلیان‌ها",
+      "alternatives": [],
+      "notes": "مفرد «هایلیان»؛ جمع «هایلیان‌ها».",
+      "state": "approved"
+    },
+    {
+      "id": 51,
+      "source": "Rupee",
+      "primary": "روپی",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 52,
+      "source": "Heart Container",
+      "primary": "گوهر جان",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 53,
+      "source": "Piece of Heart",
+      "primary": "پارهٔ گوهر جان",
+      "alternatives": [
+        {
+          "value": "پارهٔ جان",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 54,
+      "source": "Fairy Slingshot",
+      "primary": "کمانچهٔ پریان",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 54,
+      "source": "Deku Seeds",
+      "primary": "هستهٔ دکو",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 55,
+      "source": "Hookshot",
+      "primary": "قلاب‌انداز",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 55,
+      "source": "Longshot",
+      "primary": "قلاب‌انداز دوربرد",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 56,
+      "source": "Lens of Truth",
+      "primary": "چشم حقیقت",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 57,
+      "source": "Magic Jar",
+      "primary": "خمرهٔ جادو",
+      "alternatives": [
+        {
+          "value": "اکسیر",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "اکسیر جادو",
+          "priority": 3,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 58,
+      "source": "Kokiri Tunic",
+      "primary": "ردای بیشه‌زادان",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 58,
+      "source": "Goron Tunic",
+      "primary": "ردای گورون",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 58,
+      "source": "Zora Tunic",
+      "primary": "ردای آب‌زادان",
+      "alternatives": [
+        {
+          "value": "ردای زورا",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 59,
+      "source": "Hover Boots",
+      "primary": "پاپوش بادپیما",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 60,
+      "source": "Cucco / Cuccos",
+      "primary": "کوکو / کوکوها",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 61,
+      "source": "Skulltula",
+      "primary": "تارتن",
+      "alternatives": [
+        {
+          "value": "اسکالوتا",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "عنکبوت استخوانی",
+          "priority": 3,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 61,
+      "source": "Gold Skulltula",
+      "primary": "تارتن زرین",
+      "alternatives": [
+        {
+          "value": "اسکالوتای زرین",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "عنکبوت استخوانی زرین",
+          "priority": 3,
+          "status": "alternative"
+        }
+      ],
+      "notes": "عنوان «نشان تارتن زرین» برای Skulltula Token هنوز فقط پیشنهاد است.",
+      "state": "approved"
+    },
+    {
+      "id": 62,
+      "source": "Deku Scrub",
+      "primary": "برگ‌پوزه",
+      "alternatives": [
+        {
+          "value": "بوته‌زاد",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "بوته‌دکو",
+          "priority": 3,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 62,
+      "source": "Mad Scrub",
+      "primary": "برگ‌پوزهٔ سرکش",
+      "alternatives": [
+        {
+          "value": "برگ‌پوزهٔ خشمگین",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "«سرکش» جایگزین «خشمگین» شد؛ خشمگین مصوب نیست.",
+      "state": "approved"
+    },
+    {
+      "id": 62,
+      "source": "Business Scrub",
+      "primary": "برگ‌پوزهٔ دلال",
+      "alternatives": [
+        {
+          "value": "برگ‌پوزهٔ بازرگان",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "«دلال» جایگزین «بازرگان» شد؛ بازرگان مصوب نیست.",
+      "state": "approved"
+    },
+    {
+      "id": 63,
+      "source": "Poe",
+      "primary": "شبح",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 63,
+      "source": "Big Poe",
+      "primary": "شبح بزرگ",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 64,
+      "source": "Stalfos",
+      "primary": "استخوان‌پیکار",
+      "alternatives": [
+        {
+          "value": "جنگجوی استخوانی",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "استالافوس",
+          "priority": 3,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 64,
+      "source": "ReDead",
+      "primary": "گورخیز",
+      "alternatives": [
+        {
+          "value": "از گوربرخاسته",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "نال",
+          "priority": 3,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 64,
+      "source": "Keese",
+      "primary": "خفاش",
+      "alternatives": [
+        {
+          "value": "شب‌بال",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 64,
+      "source": "Fire Keese",
+      "primary": "خفاش آتشین",
+      "alternatives": [
+        {
+          "value": "شب‌بال آتشین",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 64,
+      "source": "Ice Keese",
+      "primary": "خفاش یخی",
+      "alternatives": [
+        {
+          "value": "شب‌بال یخی",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 65,
+      "source": "Warp",
+      "primary": "دورنوردی",
+      "alternatives": [
+        {
+          "value": "دورگذر",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "دورنوردی انتخاب فعلی؛ «دورگذر» نظر قدیمی و نهایی‌نشده. مشتقات نقطهٔ دورنوردی/نوای دورنوردی/درگاه آبی دورنوردی قطعی نیستند.",
+      "state": "approved"
+    },
+    {
+      "id": 66,
+      "source": "Song (general)",
+      "primary": "نوا",
+      "alternatives": [
+        {
+          "value": "نغمه",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "در ترکیب اضافی «نوای»؛ عنوان هر نوا جداگانه تعیین می‌شود.",
+      "state": "approved"
+    },
+    {
+      "id": 67,
+      "source": "Zelda's Lullaby",
+      "primary": "لالایی زلدا",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 68,
+      "source": "Song of Storms",
+      "primary": "نوای توفان",
+      "alternatives": [],
+      "notes": "«توفان» با ت، نه طوفان و نه طوفان‌ها.",
+      "state": "approved"
+    },
+    {
+      "id": 68,
+      "source": "Song of Time",
+      "primary": "نوای زمان",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 69,
+      "source": "Minuet of Forest",
+      "primary": "خرام جنگل",
+      "alternatives": [
+        {
+          "value": "خرام بیشه",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "بدیل قبلی غیرنهایی بود؛ نام مصوب خرام جنگل است.",
+      "state": "approved"
+    },
+    {
+      "id": 69,
+      "source": "Bolero of Fire",
+      "primary": "خروش آتش",
+      "alternatives": [
+        {
+          "value": "رقص شراره",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "بدیل قبلی غیرنهایی بود؛ خروش آتش مصوب است.",
+      "state": "approved"
+    },
+    {
+      "id": 69,
+      "source": "Serenade of Water",
+      "primary": "ترنم آب",
+      "alternatives": [],
+      "notes": "در بافت اضافی می‌توان «ترنمِ آب» نوشت.",
+      "state": "approved"
+    },
+    {
+      "id": 70,
+      "source": "Requiem of Spirit",
+      "primary": "مرثیهٔ روح",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 70,
+      "source": "Nocturne of Shadow",
+      "primary": "نجوای سایه",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 70,
+      "source": "Prelude of Light",
+      "primary": "دیباچهٔ نور",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 71,
+      "source": "Navi: Hey!",
+      "primary": "هی!",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 71,
+      "source": "Navi: Listen!",
+      "primary": "گوش کن!",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 71,
+      "source": "Navi: Hey! Listen!",
+      "primary": "هی! گوش کن!",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 71,
+      "source": "Navi: Look!",
+      "primary": "ببین!",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 71,
+      "source": "Navi: Watch out!",
+      "primary": "مواظب باش!",
+      "alternatives": [],
+      "notes": "هشدار خطر باید جدی باشد؛ لحن عادی ناوی سریع، صمیمی و پرانرژی.",
+      "state": "approved"
+    },
+    {
+      "id": 72,
+      "source": "You got ...! (general)",
+      "primary": "... را به دست آوردی!",
+      "alternatives": [],
+      "notes": "پیش‌فرض دریافت آیتم.",
+      "state": "approved"
+    },
+    {
+      "id": 72,
+      "source": "Found item",
+      "primary": "... را یافتی!",
+      "alternatives": [],
+      "notes": "هنگام کشف/یافتن.",
+      "state": "approved"
+    },
+    {
+      "id": 72,
+      "source": "Received gift",
+      "primary": "... را گرفتی!",
+      "alternatives": [],
+      "notes": "هنگام هدیه‌گرفتن.",
+      "state": "approved"
+    },
+    {
+      "id": 72,
+      "source": "Purchased item",
+      "primary": "... را خریدی!",
+      "alternatives": [],
+      "notes": "هنگام خرید.",
+      "state": "approved"
+    },
+    {
+      "id": 72,
+      "source": "Learned song/skill",
+      "primary": "... را آموختی!",
+      "alternatives": [],
+      "notes": "هنگام یادگیری.",
+      "state": "approved"
+    },
+    {
+      "id": 73,
+      "source": "Hero of Time",
+      "primary": "قهرمان زمان",
+      "alternatives": [
+        {
+          "value": "پهلوان زمان",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "دلیر زمان",
+          "priority": 3,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 74,
+      "source": "Sheikah people",
+      "primary": "قوم شیخ",
+      "alternatives": [
+        {
+          "value": "شیخا",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "شیکا",
+          "priority": 3,
+          "status": "alternative"
+        }
+      ],
+      "notes": "نام قوم؛ انتخاب آزاد «شیخ قوم شیخ» مقدم بر گزینهٔ الف بود. شیخ شخصیت مستقل با هویت پنهانی زلداست.",
+      "state": "approved"
+    },
+    {
+      "id": 74,
+      "source": "Sheikah individual",
+      "primary": "شیخ",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 74,
+      "source": "Sheikah people (plural)",
+      "primary": "شیخ‌ها",
+      "alternatives": [],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 75,
+      "source": "King of Evil",
+      "primary": "شاه اهریمن",
+      "alternatives": [
+        {
+          "value": "شهریار اهریمن",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "شهریار تباهی",
+          "priority": 3,
+          "status": "alternative"
+        }
+      ],
+      "notes": "شهریار اهریمن بدیل کاربر؛ شهریار تباهی صورت اولیهٔ گزینهٔ ج و غیرقطعی است. «اهریمن/اهریمنی» وصف‌های بافتی‌اند.",
+      "state": "approved"
+    },
+    {
+      "id": 76,
+      "source": "Door of Time",
+      "primary": "درگاهِ زمان",
+      "alternatives": [
+        {
+          "value": "دروازهٔ زمان",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "درِ زمان",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "آستانِ زمان",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "در سنگی داخل معبد زمان؛ خود درگاه دستگاه سفر زمانی یا دورنوردی نیست.",
+      "state": "approved"
+    },
+    {
+      "id": 77,
+      "source": "Hyrule Castle Town",
+      "primary": "پایتخت هایرول",
+      "alternatives": [
+        {
+          "value": "شهر هایرول",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "شهرِ کاخ هایرول",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "کاخ‌شهر هایرول",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "Market و Bazaar هنوز جداگانه تأیید نشده‌اند.",
+      "state": "approved"
+    },
+    {
+      "id": 78,
+      "source": "Lake Hylia",
+      "primary": "دریاچهٔ هایلیا",
+      "alternatives": [
+        {
+          "value": "دریاچهٔ هلیا",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "هامون هایلیا",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "آبگیر هایلیا",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 78,
+      "source": "Lake Hylia Shore",
+      "primary": "کرانهٔ هایلیا",
+      "alternatives": [
+        {
+          "value": "کرانهٔ دریاچهٔ هایلیا",
+          "priority": 2,
+          "status": "alternative"
+        }
+      ],
+      "notes": "کرانهٔ هایلیا پذیرفته شد؛ فرم بلندتر صرفاً پیشنهاد.",
+      "state": "approved"
+    },
+    {
+      "id": 79,
+      "source": "Goron City",
+      "primary": "گورون‌شهر",
+      "alternatives": [
+        {
+          "value": "شهر گورون",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "شهر گورون‌ها",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "سنگ‌شهر گورون",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "نام دارونیا و عنوان رهبری او مستقلاً بررسی شوند.",
+      "state": "approved"
+    },
+    {
+      "id": 80,
+      "source": "Death Mountain Crater",
+      "primary": "دهانهٔ کوهستان مرگ",
+      "alternatives": [
+        {
+          "value": "دهانهٔ آتشفشان مرگ",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "گدازه‌گاه مرگ",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "ژرفای کوهستان مرگ",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "از کوهستان، قله، مسیر صعود، گورون‌شهر و معبد آتش مستقل است.",
+      "state": "approved"
+    },
+    {
+      "id": 81,
+      "source": "Zora's Fountain",
+      "primary": "چشمهٔ آب‌زادان",
+      "alternatives": [
+        {
+          "value": "چشمهٔ زورا",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "آبگیر آب‌زادان",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "آبگیر زورا",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "انتخاب چهارگزینه‌ای ج آبگیر زورا بود، اما پیشنهاد آزادِ اول «چشمهٔ آب‌زادان» بر آن مقدم شد. چشمه/آبگیر از آستان پری بانو و دخمهٔ یخی مستقل‌اند.",
+      "state": "approved"
+    },
+    {
+      "id": 82,
+      "source": "Graveyard",
+      "primary": "آرامستان",
+      "alternatives": [
+        {
+          "value": "گورستان",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "گورگاه",
+          "priority": 3,
+          "status": "alternative"
+        }
+      ],
+      "notes": "از Royal Family's Tomb، معبد سایه، گور دامپه و کاکاریکو مستقل؛ Sun's Song هنوز ترجمهٔ نهایی ندارد.",
+      "state": "approved"
+    }
+  ],
+  "explicitly_unresolved": [
+    "Biggoron (#9)",
+    "Great King of Evil",
+    "King of Thieves / King of the Gerudo",
+    "Market / Bazaar",
+    "Sun's Song",
+    "Skulltula Token",
+    "Warp derivatives",
+    "Royal Family's Tomb (#84)",
+    "Darunia's leadership title",
+    "Ice Arrows"
+  ],
+  "pending_plan": [
+    {
+      "id": 83,
+      "source": "Gerudo Training Ground",
+      "notes": "تمرینگاه گرودو | آزمونگاه گرودو | رزمگاه گرودو | میدان رزم‌آزمایی گرودو",
+      "status": "unreviewed"
+    },
+    {
+      "id": 84,
+      "source": "Royal Family's Tomb",
+      "notes": "بازبینی آرامگاه/مقبره/دخمه",
+      "status": "unreviewed"
+    },
+    {
+      "id": 85,
+      "source": "Kokiri Sword",
+      "notes": "شمشیر بیشه‌زادان و گزینه‌های دیگر",
+      "status": "unreviewed"
+    },
+    {
+      "id": 86,
+      "source": "Light Arrow",
+      "notes": "تیر نور و گزینه‌های دیگر",
+      "status": "unreviewed"
+    },
+    {
+      "id": 87,
+      "source": "Goron's Bracelet",
+      "notes": "بازوبند گورون و گزینه‌های دیگر",
+      "status": "unreviewed"
+    },
+    {
+      "id": 88,
+      "source": "Stone of Agony",
+      "notes": "سنگ رنج و گزینه‌های دیگر",
+      "status": "unreviewed"
+    },
+    {
+      "id": 89,
+      "source": "Boss Key",
+      "notes": "کلید غول‌آخر و گزینه‌های دیگر",
+      "status": "unreviewed"
+    },
+    {
+      "id": 90,
+      "source": "Queen Gohma",
+      "notes": "ملکه گوما و گزینه‌های دیگر",
+      "status": "unreviewed"
+    },
+    {
+      "id": 91,
+      "source": "Phantom Ganon",
+      "notes": "شبح گانون و گزینه‌های دیگر",
+      "status": "unreviewed"
+    },
+    {
+      "id": 92,
+      "source": "Dark Link",
+      "notes": "لینک تاریک و گزینه‌های دیگر",
+      "status": "unreviewed"
+    },
+    {
+      "id": 93,
+      "source": "Iron Knuckle",
+      "notes": "دشمن زره‌پوش و گزینه‌های دیگر",
+      "status": "unreviewed"
+    },
+    {
+      "id": 94,
+      "source": "Dead Hand",
+      "notes": "دست مرده و گزینه‌های دیگر",
+      "status": "unreviewed"
+    },
+    {
+      "id": 95,
+      "source": "Skull Kid",
+      "notes": "اسکال کید؛ بررسی نام آزاد",
+      "status": "unreviewed"
+    },
+    {
+      "id": 96,
+      "source": "King Dodongo",
+      "notes": "شاه دودونگو و گزینه‌های دیگر",
+      "status": "unreviewed"
+    },
+    {
+      "id": 97,
+      "source": "Big Poe",
+      "notes": "بازبینی نسبت به شبح بزرگ (#63)",
+      "status": "unreviewed"
+    },
+    {
+      "id": 98,
+      "source": "Ocarina of Time",
+      "notes": "اوکارینای زمان و گزینه‌های دیگر",
+      "status": "unreviewed"
+    },
+    {
+      "id": 99,
+      "source": "Mask of Truth",
+      "notes": "نقاب حقیقت و گزینه‌های دیگر",
+      "status": "unreviewed"
+    }
+  ],
+  "safeguards": [
+    "Only documentation snapshots; do not apply substitutions to ROM or code.",
+    "Preserve all character voice policies and original ethnonyms where required.",
+    "Never treat suggested alternatives as approved replacements.",
+    "Keep case-specific item acquisition verbs.",
+    "Do not edit main Zelda repository until glossary and character voice review is complete."
+  ]
+}
