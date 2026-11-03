@@ -5,13 +5,11 @@
   "snapshot_date": "2026-11-03",
   "source": "User-approved selections in conversation; NOT extracted automatically from ROM.",
   "coverage": {
-    "numbered_entries": 82,
-    "approved_numbered_entries": 81,
-    "open_numbered_entries": [
-      9
-    ],
-    "next_id": 83,
-    "last_planned_id": 99
+    "numbered_entries": 107,
+    "approved_numbered_entries": 107,
+    "open_numbered_entries": [],
+    "next_id": 108,
+    "last_planned_id": 108
   },
   "legend": {
     "approved": "نام اصلی مورد تأیید کاربر",
@@ -126,10 +124,41 @@
     {
       "id": 9,
       "source": "Biggoron",
-      "primary": null,
-      "alternatives": [],
-      "notes": "باز؛ «گورون اژدرپیکر» مطرح شده اما تأیید نشده است.",
-      "state": "open"
+      "primary": "گورون کوه‌پیکر",
+      "alternatives": [
+        {
+          "value": "کوه‌پیکر",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "اژدرپیکر",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "گورون اژدرپیکر",
+          "priority": 4,
+          "status": "alternative"
+        },
+        {
+          "value": "گورونِ غول‌پیکر",
+          "priority": 5,
+          "status": "alternative"
+        },
+        {
+          "value": "مه‌گورون",
+          "priority": 6,
+          "status": "alternative"
+        },
+        {
+          "value": "بیگورون",
+          "priority": 7,
+          "status": "alternative"
+        }
+      ],
+      "notes": "ژاپنی ダイゴロン (Daigoron). نام اصلی مصوب «گورون کوه‌پیکر»؛ پیشنهادهای آزاد با املای اولیهٔ «کوه پیکیر» و «اژدر پیکر» به ترتیب ثبت شدند. عنوان کامل جداگانه‌ای تصویب نشده است.",
+      "state": "approved"
     },
     {
       "id": 10,
@@ -816,7 +845,7 @@
           "status": "alternative"
         }
       ],
-      "notes": "عنوان «نشان تارتن زرین» برای Skulltula Token هنوز فقط پیشنهاد است.",
+      "notes": "Skulltula Token = نشان تارتن زرین در شمارهٔ ۱۰۱ تصویب شد.",
       "state": "approved"
     },
     {
@@ -973,7 +1002,7 @@
           "status": "alternative"
         }
       ],
-      "notes": "دورنوردی انتخاب فعلی؛ «دورگذر» نظر قدیمی و نهایی‌نشده. مشتقات نقطهٔ دورنوردی/نوای دورنوردی/درگاه آبی دورنوردی قطعی نیستند.",
+      "notes": "Warp = دورنوردی مصوب؛ مشتقات ۱۰۴ تا ۱۰۷ جداگانه تصویب شده‌اند.",
       "state": "approved"
     },
     {
@@ -1272,7 +1301,7 @@
           "status": "alternative"
         }
       ],
-      "notes": "Market و Bazaar هنوز جداگانه تأیید نشده‌اند.",
+      "notes": "Market شمارهٔ ۱۰۸ هنوز باز است؛ Bazaar نیز جداگانه بررسی می‌شود.",
       "state": "approved"
     },
     {
@@ -1401,7 +1430,692 @@
           "status": "alternative"
         }
       ],
-      "notes": "از Royal Family's Tomb، معبد سایه، گور دامپه و کاکاریکو مستقل؛ Sun's Song هنوز ترجمهٔ نهایی ندارد.",
+      "notes": "مستقل از Royal Family's Tomb شمارهٔ ۸۴؛ Sun's Song = نوای آفتاب شمارهٔ ۱۰۳ تصویب شد.",
+      "state": "approved"
+    },
+    {
+      "id": 83,
+      "source": "Gerudo Training Ground",
+      "primary": "رزمگاه گرودو",
+      "alternatives": [
+        {
+          "value": "تمرینگاه گرودو",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "آزمونگاه گرودو",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "میدان رزم‌آزمایی گرودو",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 84,
+      "source": "Royal Family's Tomb",
+      "primary": "مقبرهٔ خاندان سلطنتی",
+      "alternatives": [
+        {
+          "value": "آرامگاه خاندان سلطنتی",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "آرامگاه خاندان شاهی",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "دخمهٔ خاندان شاهی",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "مستقل از آرامستان، معبد سایه، گور دامپه و کاکاریکو.",
+      "state": "approved"
+    },
+    {
+      "id": 85,
+      "source": "Kokiri Sword",
+      "primary": "شمشیر بیشه‌زادان",
+      "alternatives": [
+        {
+          "value": "تیغ بیشه‌زادان",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "شمشیر کوکیری",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "تیغ بیشه",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 86,
+      "source": "Light Arrow",
+      "primary": "تیر نورانی",
+      "alternatives": [
+        {
+          "value": "تیر نور",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "تیر فروغ",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "تیر روشنایی",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 87,
+      "source": "Goron's Bracelet",
+      "primary": "بازوبند گورون",
+      "alternatives": [
+        {
+          "value": "دستبند گورون",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "بازوبند نیروی گورون",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "حلقهٔ توان گورون",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 88,
+      "source": "Stone of Agony",
+      "primary": "سنگ رنج",
+      "alternatives": [
+        {
+          "value": "سنگ ناله",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "سنگ لرزه",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "سنگ بی‌قراری",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 89,
+      "source": "Boss Key",
+      "primary": "کلید سردسته",
+      "alternatives": [
+        {
+          "value": "کلید سر دسته",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "کلید سر کرده",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "کلید تالار نبرد نهایی",
+          "priority": 4,
+          "status": "alternative"
+        },
+        {
+          "value": "کلید غول‌آخر",
+          "priority": 5,
+          "status": "alternative"
+        },
+        {
+          "value": "کلید تالار فرمانروا",
+          "priority": 6,
+          "status": "alternative"
+        },
+        {
+          "value": "کلید تالار غول",
+          "priority": 7,
+          "status": "alternative"
+        }
+      ],
+      "notes": "گزینهٔ ب تصویب شد؛ سه بدیل اول پیشنهاد آزاد کاربرند و جایگزین اصلی نشده‌اند.",
+      "state": "approved"
+    },
+    {
+      "id": 90,
+      "source": "Queen Gohma",
+      "primary": "گوما، ملکهٔ انگل‌ها",
+      "alternatives": [
+        {
+          "value": "دیو چشم",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "دژخیم",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "ملکه گوما",
+          "priority": 4,
+          "status": "alternative"
+        },
+        {
+          "value": "شهبانوی گوما",
+          "priority": 5,
+          "status": "alternative"
+        },
+        {
+          "value": "گوما، فرمانروای تارها",
+          "priority": 6,
+          "status": "alternative"
+        }
+      ],
+      "notes": "گزینهٔ ج تصویب شد؛ «دیو چشم» و «دژخیم» پیشنهاد آزاد و غیرمصوب‌اند.",
+      "state": "approved"
+    },
+    {
+      "id": 91,
+      "source": "Phantom Ganon",
+      "primary": "دژروانِ گانون",
+      "alternatives": [
+        {
+          "value": "شبحِ دژخیم",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "شبه گانون",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "شبح گانون",
+          "priority": 4,
+          "status": "alternative"
+        },
+        {
+          "value": "سایهٔ گانون",
+          "priority": 5,
+          "status": "alternative"
+        },
+        {
+          "value": "بدل گانون",
+          "priority": 6,
+          "status": "alternative"
+        },
+        {
+          "value": "گانونِ شبح‌گون",
+          "priority": 7,
+          "status": "alternative"
+        }
+      ],
+      "notes": "دژروان واژهٔ ابداعی ادبی است، نه واژهٔ تاریخی مستند؛ انتخاب آزاد مصوب.",
+      "state": "approved"
+    },
+    {
+      "id": 92,
+      "source": "Dark Link",
+      "primary": "همزادِ تاریک",
+      "alternatives": [
+        {
+          "value": "لینک تاریک",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "سایهٔ لینک",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "لینکِ ظلمانی",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 93,
+      "source": "Iron Knuckle",
+      "primary": "دژپوش",
+      "alternatives": [
+        {
+          "value": "پولادپوش",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "آهن‌پیکر",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "جنگجوی آهنین",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 94,
+      "source": "Dead Hand",
+      "primary": "دژپنجه",
+      "alternatives": [
+        {
+          "value": "دژخیم",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "گوردست",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "دست مرده",
+          "priority": 4,
+          "status": "alternative"
+        },
+        {
+          "value": "چنگال گور",
+          "priority": 5,
+          "status": "alternative"
+        },
+        {
+          "value": "دستِ مرگ",
+          "priority": 6,
+          "status": "alternative"
+        }
+      ],
+      "notes": "پیشنهاد آزاد مصوب؛ «گور دست» صورت اولیهٔ پیشنهاد کاربر.",
+      "state": "approved"
+    },
+    {
+      "id": 95,
+      "source": "Skull Kid",
+      "primary": "بیشه‌گرد",
+      "alternatives": [
+        {
+          "value": "جمجمه‌زاد",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "بیشه‌بچه",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "استخوانک",
+          "priority": 4,
+          "status": "alternative"
+        },
+        {
+          "value": "کودکِ جمجمه‌ای",
+          "priority": 5,
+          "status": "alternative"
+        },
+        {
+          "value": "سرگشته",
+          "priority": 6,
+          "status": "alternative"
+        }
+      ],
+      "notes": "پیشنهاد آزاد مصوب؛ املای اولیه «بیشه گرد»؛ سرگشته نیز بدیل مورد پسند پیشین.",
+      "state": "approved"
+    },
+    {
+      "id": 96,
+      "source": "King Dodongo",
+      "primary": "پادشاه دودونگو",
+      "alternatives": [
+        {
+          "value": "شاه دودونگو",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "دودونگوی آتش‌سالار",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "اژدهای شاهِ دودونگو",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 97,
+      "source": "Big Poe",
+      "primary": "شبح بزرگ",
+      "alternatives": [
+        {
+          "value": "شبح سترگ",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "شبح عظیم",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "شبح غول‌آسا",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "تأیید دوبارهٔ معادل شمارهٔ ۶۳.",
+      "state": "approved"
+    },
+    {
+      "id": 98,
+      "source": "Ocarina of Time",
+      "primary": "اوکارینای زمان",
+      "alternatives": [
+        {
+          "value": "نایِ زمان",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "آوای زمان",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "نیِ زمان",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "از Song of Time = نوای زمان مستقل است.",
+      "state": "approved"
+    },
+    {
+      "id": 99,
+      "source": "Mask of Truth",
+      "primary": "نقاب حقیقت",
+      "alternatives": [
+        {
+          "value": "نقاب راستی",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "نقاب راستین",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "نقاب رازگشا",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "",
+      "state": "approved"
+    },
+    {
+      "id": 100,
+      "source": "Biggoron's Sword",
+      "primary": "شمشیر گورون کوه‌پیکر",
+      "alternatives": [
+        {
+          "value": "تیغ کوه‌پیکر",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "شمشیر کوه‌پیکر",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "تیغ گورون کوه‌پیکر",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "هماهنگ با Biggoron شمارهٔ ۹.",
+      "state": "approved"
+    },
+    {
+      "id": 101,
+      "source": "Skulltula Token",
+      "primary": "نشان تارتن زرین",
+      "alternatives": [
+        {
+          "value": "نشان تارتن",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "یادگار تارتن زرین",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "ژتون تارتن زرین",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "عبارت ژاپنی توصیفی مرتبط: 黄金のスタルチュラのしるし؛ تأیید نشده به‌عنوان عنوان رسمی.",
+      "state": "approved"
+    },
+    {
+      "id": 102,
+      "source": "Great King of Evil",
+      "primary": "اهریمن‌شاهِ بزرگ",
+      "alternatives": [
+        {
+          "value": "شاه بزرگ اهریمن",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "شهریار اعظم اهریمن",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "شاهِ اهریمنان",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "ژاپنی 大魔王 (Dai Maō)؛ مستقل از King of Evil = شاه اهریمن.",
+      "state": "approved"
+    },
+    {
+      "id": 103,
+      "source": "Sun's Song",
+      "primary": "نوای آفتاب",
+      "alternatives": [
+        {
+          "value": "سرود آفتاب",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "سرود خورشید",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "نوای خورشید",
+          "priority": 4,
+          "status": "alternative"
+        },
+        {
+          "value": "ترنم آفتاب",
+          "priority": 5,
+          "status": "alternative"
+        },
+        {
+          "value": "آوای آفتاب",
+          "priority": 6,
+          "status": "alternative"
+        }
+      ],
+      "notes": "ژاپنی 太陽の歌 (Taiyō no Uta)؛ پیشنهاد آزاد اول به تصویب نهایی رسید؛ «سرود خورشید» انتخاب اولیهٔ گزینهٔ ج بود.",
+      "state": "approved"
+    },
+    {
+      "id": 104,
+      "source": "Warp Song",
+      "primary": "نوای دورنوردی",
+      "alternatives": [
+        {
+          "value": "نوای دورگذر",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "نغمهٔ دورنوردی",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "نوای رهسپاری",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "عبارت دسته‌بندی/فنی؛ Warp = دورنوردی، Song = نوا.",
+      "state": "approved"
+    },
+    {
+      "id": 105,
+      "source": "Warp Point",
+      "primary": "لنگرگاه",
+      "alternatives": [
+        {
+          "value": "نشانگاه",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "دورگذرگاه",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "جایگاه دورنوردی",
+          "priority": 4,
+          "status": "alternative"
+        },
+        {
+          "value": "نقطهٔ دورنوردی",
+          "priority": 5,
+          "status": "alternative"
+        },
+        {
+          "value": "آستان دورنوردی",
+          "priority": 6,
+          "status": "alternative"
+        },
+        {
+          "value": "مقصد دورنوردی",
+          "priority": 7,
+          "status": "alternative"
+        }
+      ],
+      "notes": "پیشنهادهای آزاد اولیه به ترتیب نشانگاه، لنگرگاه، دورگذرگاه بودند؛ لنگرگاه با تأیید نهایی به رتبهٔ اول رسید. اصطلاح فنی؛ رسمی‌بودن عبارت در متن بازی احراز نشده.",
+      "state": "approved"
+    },
+    {
+      "id": 106,
+      "source": "Warp Portal",
+      "primary": "درگاه دورنوردی",
+      "alternatives": [
+        {
+          "value": "دورگذرگاه",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "آستان دورنوردی",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "دروازهٔ دورنوردی",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "واژهٔ ژاپنی مرتبط ワープゾーン به معنی ناحیهٔ انتقال است، نه ترجمهٔ لفظی Portal؛ رسمی‌بودن این برچسب احراز نشده.",
+      "state": "approved"
+    },
+    {
+      "id": 107,
+      "source": "Warp to…",
+      "primary": "دورنوردی به…",
+      "alternatives": [
+        {
+          "value": "به… دورنوردی کن",
+          "priority": 2,
+          "status": "alternative"
+        },
+        {
+          "value": "رهسپارِ… شو",
+          "priority": 3,
+          "status": "alternative"
+        },
+        {
+          "value": "به… منتقل شو",
+          "priority": 4,
+          "status": "alternative"
+        }
+      ],
+      "notes": "ساختار منو؛ در فرمان می‌توان «به [مقصد] دورنوردی کن!» به کار برد. ژاپنی توصیفی ～へワープする.",
       "state": "approved"
     }
   ],
@@ -1527,5 +2241,36 @@
     "Never treat suggested alternatives as approved replacements.",
     "Keep case-specific item acquisition verbs.",
     "Do not edit main Zelda repository until glossary and character voice review is complete."
-  ]
+  ],
+  "pending": [
+    {
+      "id": 108,
+      "source": "Market",
+      "state": "open",
+      "options": [
+        "بازار هایرول",
+        "بازار پایتخت",
+        "بازارگاه هایرول",
+        "میدان بازار"
+      ],
+      "notes": "هنوز هیچ گزینه‌ای انتخاب نشده؛ مستقل از Bazaar و Hyrule Castle Town = پایتخت هایرول."
+    },
+    {
+      "source": "Bazaar",
+      "state": "open"
+    },
+    {
+      "source": "Darunia leadership title",
+      "state": "open"
+    },
+    {
+      "source": "King of Thieves / King of the Gerudo",
+      "state": "open"
+    },
+    {
+      "source": "Ice Arrows",
+      "state": "open"
+    }
+  ],
+  "provenance_note": "۱ تا ۸۲ از فایل موجود حفظ شده‌اند، به‌جز تکمیل مصوب شمارهٔ ۹؛ ۸۳ تا ۱۰۷ از انتخاب‌های گفت‌وگو افزوده شدند. بدیل‌ها لزوماً مصوب نیستند. هیچ تغییری در ROM یا سورس بازی داده نشده است."
 }
