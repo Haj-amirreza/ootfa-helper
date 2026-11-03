@@ -16,6 +16,7 @@
 | رائورا (Rauru) | مصوب؛ گزینه D | rauru.md / rauru.json / rauru.txt |
 | کپورا گبورا (Kaepora Gaebora) | مصوب؛ گزینه D | kaepora-gaebora.md / kaepora-gaebora.json / kaepora-gaebora.txt |
 | میدو (Mido) | مصوب؛ گزینه D | mido.md / mido.json / mido.txt |
+| مالون (Malon) | مصوب؛ ترکیبی اختصاصی؛ لقب Fairy Boy در انتظار گزینش نهایی | malon.md / malon.json / malon.txt |
 
 ## قواعد
 - انتخاب کاربر بر پیشنهاد دستیار اولویت دارد؛ گزینه‌های تأییدنشده هرگز مصوب قلمداد نشوند.
