@@ -13,6 +13,7 @@
 | شاهدخت روتو (Princess Ruto) | مصوب؛ گزینه A | ruto.md / ruto.json / ruto.txt |
 | دارونیا (Darunia) | مصوب؛ گزینه D | darunia.md / darunia.json / darunia.txt |
 | ایمپا (Impa) | مصوب؛ گزینه A | impa.md / impa.json / impa.txt |
+| رائورا (Rauru) | مصوب؛ گزینه D | rauru.md / rauru.json / rauru.txt |
 
 ## قواعد
 - انتخاب کاربر بر پیشنهاد دستیار اولویت دارد؛ گزینه‌های تأییدنشده هرگز مصوب قلمداد نشوند.
